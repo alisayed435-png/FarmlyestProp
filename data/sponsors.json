@@ -1,0 +1,62 @@
+[
+  {
+    "id": "spn-001",
+    "name": "Farm Fresh Bank",
+    "logo": "https://placehold.co/200x80/3d7a3d/ffffff?text=Farm+Fresh+Bank",
+    "website": "https://farmfreshbank.example.com",
+    "tagline": "Banking that grows with your farm",
+    "tier": "national",
+    "regions": ["all"],
+    "startDate": "2024-01-01",
+    "endDate": "2024-12-31",
+    "active": true
+  },
+  {
+    "id": "spn-002",
+    "name": "Organic Seeds Co.",
+    "logo": "https://placehold.co/200x80/e67e22/ffffff?text=Organic+Seeds",
+    "website": "https://organicseeds.example.com",
+    "tagline": "Non-GMO seeds for sustainable growers",
+    "tier": "regional",
+    "regions": ["CA", "OR", "WA"],
+    "startDate": "2024-03-01",
+    "endDate": "2024-11-30",
+    "active": true
+  },
+  {
+    "id": "spn-003",
+    "name": "Green Tractor Supply",
+    "logo": "https://placehold.co/200x80/2d5f2d/ffffff?text=Green+Tractor",
+    "website": "https://greentractor.example.com",
+    "tagline": "Equipment for the modern farmer",
+    "tier": "national",
+    "regions": ["all"],
+    "startDate": "2024-01-01",
+    "endDate": "2025-01-01",
+    "active": true
+  },
+  {
+    "id": "spn-004",
+    "name": "Artisan Packaging Co.",
+    "logo": "https://placehold.co/200x80/8cbd8c/1a3a1a?text=Artisan+Packaging",
+    "website": "https://artisanpackaging.example.com",
+    "tagline": "Sustainable packaging for local producers",
+    "tier": "local",
+    "regions": ["NY", "NJ", "CT"],
+    "startDate": "2024-06-01",
+    "endDate": "2024-12-31",
+    "active": true
+  },
+  {
+    "id": "spn-005",
+    "name": "FarmBooks Accounting",
+    "logo": "https://placehold.co/200x80/5a9f5a/ffffff?text=FarmBooks",
+    "website": "https://farmbooks.example.com",
+    "tagline": "Simple accounting for agricultural businesses",
+    "tier": "regional",
+    "regions": ["TX", "OK", "NM"],
+    "startDate": "2024-01-15",
+    "endDate": "2025-01-15",
+    "active": true
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "mkt-001",
+    "slug": "union-square-greenmarket",
+    "name": "Union Square Greenmarket",
+    "description": "New York City's flagship farmers market featuring over 140 regional farmers, fishers, and bakers. One of the largest and most diverse markets in the country, offering fresh produce, artisan cheeses, baked goods, and locally-raised meats year-round.",
+    "address": "Union Square West",
+    "city": "New York",
+    "state": "NY",
+    "zip": "10003",
+    "schedule": {
+      "days": ["Monday", "Wednesday", "Friday", "Saturday"],
+      "hours": "8:00 AM - 6:00 PM",
+      "season": "year-round"
+    },
+    "categories": ["Produce", "Dairy", "Meat", "Baked Goods", "Flowers"],
+    "imageUrl": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=800&h=600&fit=crop&q=80",
+    "website": "https://www.grownyc.org/greenmarket/manhattan/union-square-sat",
+    "phone": "(212) 788-7476",
+    "lat": 40.7359,
+    "lng": -73.9911,
+    "featured": true,
+    "active": true
+  },
+  {
+    "id": "mkt-002",
+    "slug": "pike-place-market",
+    "name": "Pike Place Market",
+    "description": "Seattle's iconic public market overlooking Elliott Bay. Home to farmers, craftspeople, and specialty food purveyors since 1907. Experience the famous fish throwing, stunning flower displays, and the original Starbucks.",
+    "address": "85 Pike Street",
+    "city": "Seattle",
+    "state": "WA",
+    "zip": "98101",
+    "schedule": {
+      "days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      "hours": "9:00 AM - 6:00 PM",
+      "season": "year-round"
+    },
+    "categories": ["Produce", "Seafood", "Crafts", "Flowers", "Specialty Foods"],
+    "imageUrl": "https://images.unsplash.com/photo-1541123356219-284ebe98ae3b?w=800&h=600&fit=crop&q=80",
+    "website": "https://www.pikeplacemarket.org",
+    "lat": 47.6097,
+    "lng": -122.3425,
+    "featured": true,
+    "active": true
+  },
+  {
+    "id": "mkt-003",
+    "slug": "santa-monica-farmers-market",
+    "name": "Santa Monica Farmers Market",
+    "description": "One of California's largest certified farmers markets, beloved by celebrity chefs and local families alike. Known for exceptional organic produce and the freshest seasonal fruits from local California farms.",
+    "address": "Arizona Avenue & 3rd Street",
+    "city": "Santa Monica",
+    "state": "CA",
+    "zip": "90401",
+    "schedule": {
+      "days": ["Wednesday", "Saturday"],
+      "hours": "8:00 AM - 1:00 PM",
+      "season": "year-round"
+    },
+    "categories": ["Produce", "Organic", "Prepared Foods", "Flowers"],
+    "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?w=800&h=600&fit=crop&q=80",
+    "website": "https://www.smgov.net/farmersmarket",
+    "lat": 34.0195,
+    "lng": -118.4912,
+    "featured": true,
+    "active": true
+  },
+  {
+    "id": "mkt-004",
+    "slug": "eastern-market-detroit",
+    "name": "Eastern Market",
+    "description": "Detroit's historic public market district spanning six blocks, operating since 1891. Features over 150 vendors on Saturdays offering fresh produce, meats, specialty foods, and the famous Flower Day.",
+    "address": "2934 Russell Street",
+    "city": "Detroit",
+    "state": "MI",
+    "zip": "48207",
+    "schedule": {
+      "days": ["Saturday", "Tuesday"],
+      "hours": "6:00 AM - 4:00 PM",
+      "season": "year-round"
+    },
+    "categories": ["Produce", "Meat", "Specialty Foods", "Flowers", "Crafts"],
+    "imageUrl": "https://images.unsplash.com/photo-1533900298318-6b8da08a523e?w=800&h=600&fit=crop&q=80",
+    "website": "https://www.easternmarket.org",
+    "lat": 42.3489,
+    "lng": -83.0400,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "mkt-005",
+    "slug": "portland-saturday-market",
+    "name": "Portland Saturday Market",
+    "description": "The largest continuously operating outdoor arts and crafts market in the United States. Located along the scenic Willamette River, featuring handmade goods from local artisans and farm-fresh foods.",
+    "address": "2 SW Naito Parkway",
+    "city": "Portland",
+    "state": "OR",
+    "zip": "97204",
+    "schedule": {
+      "days": ["Saturday", "Sunday"],
+      "hours": "10:00 AM - 5:00 PM",
+      "season": "seasonal",
+      "seasonStart": "March",
+      "seasonEnd": "December"
+    },
+    "categories": ["Crafts", "Produce", "Prepared Foods", "Art"],
+    "imageUrl": "https://images.unsplash.com/photo-1608198093002-ad4e005f11e4?w=800&h=600&fit=crop&q=80",
+    "website": "https://www.portlandsaturdaymarket.com",
+    "lat": 45.5231,
+    "lng": -122.6701,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "mkt-006",
+    "slug": "austin-farmers-market",
+    "name": "Austin Farmers Market",
+    "description": "Central Texas's premier farmers market located at Mueller Lake Park. Features 100% locally grown and produced goods, live music, and a welcoming community atmosphere every weekend.",
+    "address": "4209 Airport Blvd",
+    "city": "Austin",
+    "state": "TX",
+    "zip": "78722",
+    "schedule": {
+      "days": ["Saturday", "Sunday"],
+      "hours": "9:00 AM - 1:00 PM",
+      "season": "year-round"
+    },
+    "categories": ["Produce", "Meat", "Dairy", "Prepared Foods", "Plants"],
+    "imageUrl": "https://images.unsplash.com/photo-1550989460-0adf9ea622e2?w=800&h=600&fit=crop&q=80",
+    "website": "https://austinfarmersmarket.org",
+    "lat": 30.2995,
+    "lng": -97.7065,
+    "featured": true,
+    "active": true
+  },
+  {
+    "id": "mkt-007",
+    "slug": "boulder-farmers-market",
+    "name": "Boulder Farmers Market",
+    "description": "Colorado's premier outdoor market nestled against the stunning Flatiron mountains. Featuring organic produce, grass-fed meats, artisan breads, and live entertainment in the heart of downtown.",
+    "address": "13th Street & Canyon Blvd",
+    "city": "Boulder",
+    "state": "CO",
+    "zip": "80302",
+    "schedule": {
+      "days": ["Saturday", "Wednesday"],
+      "hours": "8:00 AM - 2:00 PM",
+      "season": "seasonal",
+      "seasonStart": "April",
+      "seasonEnd": "November"
+    },
+    "categories": ["Produce", "Organic", "Meat", "Baked Goods", "Crafts"],
+    "imageUrl": "https://images.unsplash.com/photo-1470072768013-bf9532016c10?w=800&h=600&fit=crop&q=80",
+    "lat": 40.0150,
+    "lng": -105.2705,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "mkt-008",
+    "slug": "charleston-city-market",
+    "name": "Charleston City Market",
+    "description": "A beloved Charleston institution since 1804, spanning four blocks in the historic downtown district. Features local sweetgrass basket weavers, artisan crafts, and Southern specialty foods.",
+    "address": "188 Meeting Street",
+    "city": "Charleston",
+    "state": "SC",
+    "zip": "29401",
+    "schedule": {
+      "days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      "hours": "9:30 AM - 5:30 PM",
+      "season": "year-round"
+    },
+    "categories": ["Crafts", "Specialty Foods", "Art", "Souvenirs"],
+    "imageUrl": "https://images.unsplash.com/photo-1600585152220-90363fe7e115?w=800&h=600&fit=crop&q=80",
+    "website": "https://thecharlestoncitymarket.com",
+    "lat": 32.7813,
+    "lng": -79.9311,
+    "featured": false,
+    "active": true
+  }
+]

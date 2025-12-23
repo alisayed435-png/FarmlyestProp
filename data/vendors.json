@@ -1,0 +1,300 @@
+[
+  {
+    "id": "vnd-001",
+    "slug": "green-valley-organics",
+    "name": "Green Valley Organics",
+    "tagline": "Certified organic vegetables grown with love",
+    "bio": "Family-owned since 1985, Green Valley Organics specializes in heirloom tomatoes, leafy greens, and seasonal vegetables. Our 50-acre certified organic farm uses sustainable practices including cover cropping, composting, and integrated pest management. We're proud to serve our community with the freshest, most nutritious produce available.",
+    "logo": "https://images.unsplash.com/photo-1595855759920-86582396756a?w=200&h=200&fit=crop&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=800&h=600&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1540420773420-3366772f4999?w=800&h=600&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1518843875459-f738682238a6?w=800&h=600&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1594282486552-05b4d80fbb9f?w=800&h=600&fit=crop&q=80"
+    ],
+    "categories": ["Produce", "Organic", "Vegetables"],
+    "seasonality": "March - November",
+    "website": "https://greenvalleyorganics.example.com",
+    "shopUrl": "https://greenvalleyorganics.example.com/shop",
+    "email": "hello@greenvalleyorganics.example.com",
+    "socials": {
+      "instagram": "@greenvalleyorganics",
+      "facebook": "GreenValleyOrganicsFarm"
+    },
+    "tier": "premium",
+    "featured": true,
+    "status": "approved",
+    "createdAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "id": "vnd-002",
+    "slug": "sunrise-bakery",
+    "name": "Sunrise Artisan Bakery",
+    "tagline": "Handcrafted breads baked fresh daily",
+    "bio": "At Sunrise Artisan Bakery, we believe in the magic of slow fermentation and quality ingredients. Our sourdough starters are over 20 years old, and we mill our own flour from locally-sourced grains. From crusty baguettes to decadent cinnamon rolls, every item is made with care.",
+    "logo": "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=200&h=200&fit=crop&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=800&h=600&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1549931319-a545dcf3bc73?w=800&h=600&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=800&h=600&fit=crop&q=80"
+    ],
+    "categories": ["Baked Goods", "Bread", "Pastries"],
+    "seasonality": "Year-round",
+    "website": "https://sunrisebakery.example.com",
+    "email": "orders@sunrisebakery.example.com",
+    "phone": "(555) 234-5678",
+    "socials": {
+      "instagram": "@sunriseartisanbakery",
+      "facebook": "SunriseArtisanBakery"
+    },
+    "tier": "pro",
+    "featured": true,
+    "status": "approved",
+    "createdAt": "2024-02-20T09:15:00Z"
+  },
+  {
+    "id": "vnd-003",
+    "slug": "happy-hen-farms",
+    "name": "Happy Hen Farms",
+    "tagline": "Pasture-raised eggs from happy hens",
+    "bio": "Our hens roam freely on lush pastures, eating bugs, grass, and certified organic feed. The result? Eggs with deep orange yolks and incredible flavor. We also raise heritage breed chickens for the most flavorful, ethically-raised poultry you'll find.",
+    "logo": "https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?w=200&h=200&fit=crop&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?w=800&h=600&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1569288063477-a24eb4e1e571?w=800&h=600&fit=crop&q=80"
+    ],
+    "categories": ["Eggs", "Poultry", "Meat"],
+    "seasonality": "Year-round",
+    "website": "https://happyhenfarms.example.com",
+    "email": "info@happyhenfarms.example.com",
+    "socials": {
+      "instagram": "@happyhenfarms"
+    },
+    "tier": "pro",
+    "featured": false,
+    "status": "approved",
+    "createdAt": "2024-01-28T14:45:00Z"
+  },
+  {
+    "id": "vnd-004",
+    "slug": "meadow-creek-dairy",
+    "name": "Meadow Creek Dairy",
+    "tagline": "Award-winning artisan cheeses",
+    "bio": "Nestled in the rolling hills, Meadow Creek Dairy produces small-batch, cave-aged cheeses from our own herd of Jersey cows. Our Grayson cheese has won multiple American Cheese Society awards. Visit our farm store for fresh milk, butter, and our full cheese selection.",
+    "logo": "https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d?w=200&h=200&fit=crop&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d?w=800&h=600&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1452195100486-9cc805987862?w=800&h=600&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1559561853-08451507cbe7?w=800&h=600&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1589881133825-bbb3b9471b1b?w=800&h=600&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517093157656-b9eccef91cb1?w=800&h=600&fit=crop&q=80"
+    ],
+    "categories": ["Dairy", "Cheese", "Milk"],
+    "seasonality": "Year-round",
+    "website": "https://meadowcreekdairy.example.com",
+    "shopUrl": "https://meadowcreekdairy.example.com/order",
+    "email": "cheese@meadowcreekdairy.example.com",
+    "socials": {
+      "instagram": "@meadowcreekdairy",
+      "facebook": "MeadowCreekDairyCheese"
+    },
+    "tier": "premium",
+    "featured": true,
+    "status": "approved",
+    "createdAt": "2023-11-10T11:00:00Z"
+  },
+  {
+    "id": "vnd-005",
+    "slug": "wildflower-honey-co",
+    "name": "Wildflower Honey Co.",
+    "tagline": "Pure raw honey from local apiaries",
+    "bio": "We're passionate beekeepers committed to sustainable apiculture. Our bees forage on wildflowers, clover, and orchard blossoms across multiple local farms. Try our varietals including wildflower, buckwheat, and seasonal infusions with lavender or hot pepper.",
+    "logo": "https://images.unsplash.com/photo-1587049352846-4a222e784d38?w=200&h=200&fit=crop&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1587049352846-4a222e784d38?w=800&h=600&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1558642452-9d2a7deb7f62?w=800&h=600&fit=crop&q=80"
+    ],
+    "categories": ["Honey", "Specialty Foods"],
+    "seasonality": "Year-round (limited winter supply)",
+    "website": "https://wildflowerhoney.example.com",
+    "email": "buzz@wildflowerhoney.example.com",
+    "socials": {
+      "instagram": "@wildflowerhoneyco"
+    },
+    "tier": "free",
+    "featured": false,
+    "status": "approved",
+    "createdAt": "2024-03-05T16:20:00Z"
+  },
+  {
+    "id": "vnd-006",
+    "slug": "riverside-mushrooms",
+    "name": "Riverside Mushroom Farm",
+    "tagline": "Gourmet mushrooms grown sustainably",
+    "bio": "From shiitake to lion's mane, we grow over 12 varieties of gourmet and medicinal mushrooms in our climate-controlled facility. Our spent substrate becomes compost for local farms, completing the cycle. Perfect for chefs and home cooks seeking exceptional fungi.",
+    "logo": "https://images.unsplash.com/photo-1518977956812-cd3dbadaaf31?w=200&h=200&fit=crop&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1518977956812-cd3dbadaaf31?w=800&h=600&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1504545102780-26774c1bb073?w=800&h=600&fit=crop&q=80"
+    ],
+    "categories": ["Produce", "Mushrooms", "Specialty Foods"],
+    "seasonality": "Year-round",
+    "email": "grow@riversidemushrooms.example.com",
+    "socials": {
+      "instagram": "@riversidemushrooms"
+    },
+    "tier": "free",
+    "featured": false,
+    "status": "approved",
+    "createdAt": "2024-04-12T08:30:00Z"
+  },
+  {
+    "id": "vnd-007",
+    "slug": "heritage-meats",
+    "name": "Heritage Meats Co.",
+    "tagline": "Ethically raised heritage breed meats",
+    "bio": "We raise Berkshire pigs, Red Devon cattle, and heritage turkeys on open pastures using regenerative farming practices. Our animals are never given antibiotics or hormones. Butchered on-farm for the highest quality cuts and whole-animal utilization.",
+    "logo": "https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?w=200&h=200&fit=crop&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?w=800&h=600&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1551028150-64b9f398f678?w=800&h=600&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=800&h=600&fit=crop&q=80"
+    ],
+    "categories": ["Meat", "Pork", "Beef"],
+    "seasonality": "Year-round",
+    "website": "https://heritagemeats.example.com",
+    "shopUrl": "https://heritagemeats.example.com/shop",
+    "email": "orders@heritagemeats.example.com",
+    "phone": "(555) 876-5432",
+    "socials": {
+      "instagram": "@heritagemeatsco",
+      "facebook": "HeritageMeatsCo"
+    },
+    "tier": "premium",
+    "featured": true,
+    "status": "approved",
+    "createdAt": "2023-09-22T10:00:00Z"
+  },
+  {
+    "id": "vnd-008",
+    "slug": "lavender-dreams-farm",
+    "name": "Lavender Dreams Farm",
+    "tagline": "Handcrafted lavender products",
+    "bio": "Our 5-acre lavender farm produces beautiful dried bundles, essential oils, sachets, and culinary lavender. We also make handcrafted soaps, lotions, and bath products. Visit during bloom season (June-July) for U-pick and farm tours!",
+    "logo": "https://images.unsplash.com/photo-1468327768560-75b778cbb551?w=200&h=200&fit=crop&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1468327768560-75b778cbb551?w=800&h=600&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1499002238440-d264edd596ec?w=800&h=600&fit=crop&q=80"
+    ],
+    "categories": ["Flowers", "Body Care", "Specialty Foods"],
+    "seasonality": "Products year-round, U-pick June-July",
+    "website": "https://lavenderdreams.example.com",
+    "email": "hello@lavenderdreams.example.com",
+    "socials": {
+      "instagram": "@lavenderdreamsfarm",
+      "facebook": "LavenderDreamsFarm"
+    },
+    "tier": "pro",
+    "featured": false,
+    "status": "approved",
+    "createdAt": "2024-02-01T13:15:00Z"
+  },
+  {
+    "id": "vnd-009",
+    "slug": "coastal-catch-seafood",
+    "name": "Coastal Catch Seafood",
+    "tagline": "Sustainably caught local seafood",
+    "bio": "Direct from our family's fishing boats to your table. We practice sustainable fishing and offer the freshest catch including wild salmon, Dungeness crab, oysters, and seasonal fish. Pre-order for market pickup or visit our waterfront shop.",
+    "logo": "https://images.unsplash.com/photo-1534604973900-c43ab4c2e0ab?w=200&h=200&fit=crop&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1534604973900-c43ab4c2e0ab?w=800&h=600&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1510130387422-82bed34b37e9?w=800&h=600&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1559737558-2f5a35f4523b?w=800&h=600&fit=crop&q=80"
+    ],
+    "categories": ["Seafood", "Fish", "Shellfish"],
+    "seasonality": "Year-round (varieties vary by season)",
+    "website": "https://coastalcatch.example.com",
+    "email": "fish@coastalcatch.example.com",
+    "phone": "(555) 345-6789",
+    "socials": {
+      "instagram": "@coastalcatchseafood"
+    },
+    "tier": "pro",
+    "featured": false,
+    "status": "approved",
+    "createdAt": "2024-01-08T07:45:00Z"
+  },
+  {
+    "id": "vnd-010",
+    "slug": "apple-hill-orchard",
+    "name": "Apple Hill Orchard",
+    "tagline": "50+ heirloom apple varieties",
+    "bio": "Fourth-generation apple growers specializing in heirloom varieties you won't find in stores. From crisp Honeycrisps to rare Esopus Spitzenburgs, we grow over 50 varieties. Fresh cider pressed on-site, plus apple butter, dried apples, and our famous apple cider donuts!",
+    "logo": "https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?w=200&h=200&fit=crop&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?w=800&h=600&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1567306226416-28f0efdc88ce?w=800&h=600&fit=crop&q=80"
+    ],
+    "categories": ["Produce", "Fruit", "Cider", "Baked Goods"],
+    "seasonality": "August - March",
+    "website": "https://applehillorchard.example.com",
+    "email": "info@applehillorchard.example.com",
+    "socials": {
+      "instagram": "@applehillorchard",
+      "facebook": "AppleHillOrchard"
+    },
+    "tier": "pro",
+    "featured": false,
+    "status": "approved",
+    "createdAt": "2023-08-15T09:30:00Z"
+  },
+  {
+    "id": "vnd-011",
+    "slug": "pickle-barrel-ferments",
+    "name": "Pickle Barrel Ferments",
+    "tagline": "Live-culture fermented foods",
+    "bio": "Gut health starts here! We make small-batch sauerkraut, kimchi, pickles, and kombucha using time-honored fermentation methods. All produce is locally sourced and organic when possible. Our ferments are raw, unpasteurized, and packed with probiotics.",
+    "logo": "https://images.unsplash.com/photo-1540420773420-3366772f4999?w=200&h=200&fit=crop&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1540420773420-3366772f4999?w=800&h=600&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1609501676725-7186f017a4b7?w=800&h=600&fit=crop&q=80"
+    ],
+    "categories": ["Specialty Foods", "Fermented", "Probiotics"],
+    "seasonality": "Year-round",
+    "email": "ferment@picklebarrel.example.com",
+    "socials": {
+      "instagram": "@picklebarrelferments"
+    },
+    "tier": "free",
+    "featured": false,
+    "status": "approved",
+    "createdAt": "2024-05-20T11:00:00Z"
+  },
+  {
+    "id": "vnd-012",
+    "slug": "bloom-flower-farm",
+    "name": "Bloom Flower Farm",
+    "tagline": "Seasonal cut flowers grown naturally",
+    "bio": "We grow gorgeous, naturally-cultivated flowers for bouquets, weddings, and events. From spring tulips to summer dahlias and fall sunflowers, our blooms reflect the seasons. Bouquet subscriptions and wedding services available.",
+    "logo": "https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=200&h=200&fit=crop&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=800&h=600&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1487530811176-3780de880c2d?w=800&h=600&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1469259943454-aa100abba749?w=800&h=600&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1494336934272-f0efcedfc8d7?w=800&h=600&fit=crop&q=80"
+    ],
+    "categories": ["Flowers", "Events", "Subscriptions"],
+    "seasonality": "April - October",
+    "website": "https://bloomflowerfarm.example.com",
+    "email": "blooms@bloomflowerfarm.example.com",
+    "socials": {
+      "instagram": "@bloomflowerfarm",
+      "facebook": "BloomFlowerFarm",
+      "tiktok": "@bloomflowerfarm"
+    },
+    "tier": "premium",
+    "featured": true,
+    "status": "approved",
+    "createdAt": "2023-12-01T14:00:00Z"
+  }
+]
